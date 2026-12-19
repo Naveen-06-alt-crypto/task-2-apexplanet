@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Contact & Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#home">StudentHub</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#contact">Contact</a>
+        <a href="#tasks">To-Do List</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">WELCOME TO STUDENTHUB</p>
+        <h1>Stay connected.<br><span>Stay organized.</span></h1>
+        <p class="hero-copy">A simple responsive website to send a message and manage your daily tasks.</p>
+        <a class="primary-link" href="#contact">Get started</a>
+      </div>
+      <div class="hero-card" aria-label="Task management illustration">
+        <div class="hero-card-top"><span></span><span></span><span></span></div>
+        <div class="hero-card-content">
+          <div class="avatar">S</div>
+          <h2>My workspace</h2>
+          <p>Make today productive!</p>
+          <div class="mock-line"></div>
+          <div class="mock-line short"></div>
+          <div class="mock-task">✓ &nbsp; Complete assignment</div>
+          <div class="mock-task">○ &nbsp; Review notes</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-grid">
+      <section class="panel contact-panel" id="contact">
+        <p class="eyebrow">LET'S TALK</p>
+        <h2>Contact Form</h2>
+        <p class="section-copy">Fill in the details below to send a message.</p>
+        <form id="contactForm" novalidate>
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+          <small class="error" id="nameError"></small>
+
+          <label for="email">Email address</label>
+          <input type="text" id="email" name="email" placeholder="example@email.com">
+          <small class="error" id="emailError"></small>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..."></textarea>
+          <small class="error" id="messageError"></small>
+
+          <button class="primary-button" type="submit">Submit message</button>
+          <p id="formSuccess" class="success" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel todo-panel" id="tasks">
+        <p class="eyebrow">PLAN YOUR DAY</p>
+        <h2>My To-Do List</h2>
+        <p class="section-copy">Add tasks and remove them when they are complete.</p>
+        <form id="todoForm" class="todo-form">
+          <label class="visually-hidden" for="taskInput">New task</label>
+          <input type="text" id="taskInput" placeholder="Enter a task..." maxlength="100">
+          <button class="primary-button" type="submit">Add</button>
+        </form>
+        <p id="taskError" class="error" role="alert"></p>
+        <ul id="taskList" class="task-list">
+          <li class="empty-state" id="emptyState">Your tasks will appear here.</li>
+        </ul>
+        <p class="task-tip">Tip: Select a task to mark it as completed.</p>
+      </section>
+    </section>
+
+    <section class="features" aria-label="Website features">
+      <article><span class="feature-icon">✉</span><h3>Easy contact</h3><p>Simple form with input validation.</p></article>
+      <article><span class="feature-icon">✓</span><h3>Task tracking</h3><p>Add, complete and delete tasks.</p></article>
+      <article><span class="feature-icon">▣</span><h3>Responsive design</h3><p>Works on desktop, tablet and mobile.</p></article>
+    </section>
+  </main>
+
+  <footer><p>© 2026 StudentHub. Built with HTML, CSS and JavaScript.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
